@@ -1,0 +1,10 @@
+@media (max-width: 768px) {
+  img[alt="Demo"] {
+    max-width: 100%;
+    height: auto;
+  }
+  
+  table {
+    font-size: 14px;
+  }
+}
