@@ -2,9 +2,9 @@
 
 > Transforming businesses through intelligent automation and cutting-edge AI solutions
 
-[![Website](https://img.shields.io/badge/Website-kamtech.io-blue?style=for-the-badge&logo=google-chrome&logoColor=white)](https://kamtech.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/company/kamtech)
-[![Email](https://img.shields.io/badge/Email-contact@kamtech.io-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@kamtech.io)
+[![Website](https://img.shields.io/badge/Website-kamtech.io-blue?style=for-the-badge&logo=google-chrome&logoColor=white)](https://kamtechnews.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/julesmariuskamta)
+[![Email](https://img.shields.io/badge/Email-contact@kamtech.io-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kamtech19@gmail.com)
 
 ---
 
